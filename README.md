@@ -29,6 +29,7 @@ One static binary: audit, a plan you read first, and a safety timer that undoes 
 > [!NOTE]
 > vps-ready is at **v0.8** and works on Debian 12/13 and Ubuntu 22.04/24.04/26.04 with systemd: `detect` and `audit` (34 controls), and `plan`, `apply`, `confirm` and `rollback` for [twelve modules](#what-it-does). Expect breaking changes before 1.0.
 
+<!-- site:start -->
 ## Quick start
 
 On the server, as root. Installation is three steps on purpose: download, read, run.
@@ -149,6 +150,8 @@ The engine is built around these rules, so they hold for every module rather tha
 | Alpine | 3.2x | nftables | OpenRC | later |
 
 Architectures: x86_64 and aarch64, as static musl binaries. Windows, BSD, Kubernetes nodes and fleet management are out of scope.
+
+<!-- site:end -->
 
 ## Documentation
 
